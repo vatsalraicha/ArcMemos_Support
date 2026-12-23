@@ -40,7 +40,7 @@ Select it and click the trash button. The audio and the transcript go to the Tra
 Settings › Storage shows what the recordings and models take. "Remove…" next to Large frees about 3 GB. Small stays, and you can download Large again at any time.
 
 **Does anything get uploaded?**
-No. ArcMemos only goes online to download its speech models. See the [privacy policy](https://www.vatsallabs.com/privacy#arcmemos).
+No. ArcMemos only goes online to download its speech models and to check your purchase with the App Store. See the [privacy policy](https://www.vatsallabs.com/privacy#arcmemos).
 
 **Do I have to tell people I'm recording?**
 In many places the law says yes, and it's good manners everywhere. Tell people before you start.
