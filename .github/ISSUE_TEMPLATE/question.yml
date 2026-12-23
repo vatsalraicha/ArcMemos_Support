@@ -1,0 +1,14 @@
+name: Ask a question or suggest something
+description: How do I…? Could ArcMemos…?
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Please don't post recordings, transcripts, or the names of people on your calls.
+  - type: textarea
+    id: text
+    attributes:
+      label: Your question or idea
+    validations:
+      required: true

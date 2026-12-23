@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Refunds and payments
+    url: https://reportaproblem.apple.com
+    about: Apple handles these.
+  - name: Privacy policy
+    url: https://www.vatsallabs.com/privacy#arcmemos
+    about: What ArcMemos does with your data. In short, it stays on your Mac.

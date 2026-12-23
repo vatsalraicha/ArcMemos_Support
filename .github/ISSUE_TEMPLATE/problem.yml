@@ -1,0 +1,53 @@
+name: Report a problem
+description: Something in ArcMemos doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Please don't post recordings, transcripts, or the names of people on your calls.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Recording
+        - The transcript (wrong or missing words)
+        - Speakers and names
+        - Playing, searching or exporting
+        - Downloading a model
+        - Something else
+    validations:
+      required: true
+  - type: dropdown
+    id: model
+    attributes:
+      label: Which model did you use?
+      options: [Small, Large, "I don't know"]
+  - type: input
+    id: versions
+    attributes:
+      label: Your Mac, macOS and ArcMemos version
+      description: "Apple menu › About This Mac, and ArcMemos › Settings › About"
+      placeholder: "For example: MacBook Air M2, macOS 26.4, ArcMemos 1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: sound
+    attributes:
+      label: Were you using headphones or speakers?
+      options: [Wired headphones, Bluetooth headphones, Speakers, "Doesn't matter for this"]
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before you send
+      options:
+        - label: I haven't included any recording, transcript or other people's names.
+          required: true
